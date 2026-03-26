@@ -1,0 +1,64 @@
+.simply__wrapper{
+    display: flex;
+    // background-color: red;
+    justify-content: center;
+    align-items: center;
+        background-color: #FFDAB9;
+}
+
+
+.simply__right{
+    position: relative;
+}
+
+
+.simply__left{
+    // background-color: orange;
+    padding: 50px;
+    margin-left: 100px;
+    margin-bottom: 100px;
+}
+.simply__txt{
+    margin-top: 10px;
+    margin-bottom: 10px;
+        font-weight: 400;
+        font-style: Regular;
+        font-size: 16px;
+        line-height: 24px;
+        letter-spacing: 0px;
+}
+
+
+.simply__title{
+    font-weight: 600;
+        font-style: Bold;
+        font-size: 40px;
+        line-height: 100%;
+        letter-spacing: 0px;
+}
+
+.simply__btn{
+    width: 193px;
+        height: 51px;
+        opacity: 1;
+        top: 503px;
+        left: 150px;
+        border-radius: 100px;
+        padding-top: 16px;
+        padding-right: 24px;
+        padding-bottom: 16px;
+        padding-left: 24px;
+        gap: 10px;
+        background-color: rgba(10, 119, 95, 1);
+        border: none;
+        color: white;
+        font-family: "Roboto", sans-serif;
+}
+
+
+.simply__supimg{
+    position: absolute;
+top: -60px;
+right: 600px;
+
+}
